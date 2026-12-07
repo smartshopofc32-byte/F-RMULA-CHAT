@@ -2705,7 +2705,7 @@
         function checkSpam(text) {
           var now = Date.now();
           sendTimes = sendTimes.filter(function (t) { return now - t < 5000; });
-          if (sendTimes.length >= 4) {
+          if (sendTimes.length >= 10) {
             spamLockUntil = now + 20000;
             showSpamLock();
             if (!spamTimer) spamTimer = setInterval(showSpamLock, 500);
